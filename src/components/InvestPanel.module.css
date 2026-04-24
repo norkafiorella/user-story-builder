@@ -1,0 +1,145 @@
+.container { padding: 1.5rem 0; }
+
+.storyCard {
+  background: var(--color-surface-2);
+  border: 0.5px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.storyLabel {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-text-3);
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.storyText {
+  font-size: 15px;
+  color: var(--color-text);
+  font-style: italic;
+  line-height: 1.6;
+}
+
+.explainer {
+  background: var(--color-blue-bg);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.explainerTitle {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-blue-text);
+  margin-bottom: 6px;
+}
+
+.explainerText {
+  font-size: 13px;
+  color: var(--color-blue-text);
+  opacity: 0.85;
+  line-height: 1.7;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 12px;
+  margin-bottom: 1.5rem;
+}
+
+.investCard {
+  background: var(--color-surface);
+  border: 0.5px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 1rem 1.25rem;
+}
+
+.cardTop {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.letterWrap {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.letter {
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--color-text);
+  line-height: 1;
+}
+
+.word {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.badge {
+  font-size: 11px;
+  padding: 3px 9px;
+  border-radius: 20px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.principle {
+  font-size: 12px;
+  color: var(--color-text-2);
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+.feedback {
+  border-top: 0.5px solid var(--color-border);
+  padding-top: 10px;
+}
+
+.feedbackLabel {
+  font-size: 11px;
+  color: var(--color-text-3);
+  font-weight: 600;
+  display: block;
+  margin-bottom: 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.feedbackText {
+  font-size: 12px;
+  color: var(--color-text);
+  line-height: 1.5;
+}
+
+.summary {
+  background: var(--color-surface-2);
+  border-radius: var(--radius-md);
+  padding: 1rem 1.25rem;
+}
+
+.summaryLabel {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--color-text-3);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.summaryText {
+  font-size: 13px;
+  color: var(--color-text);
+  line-height: 1.6;
+}

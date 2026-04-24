@@ -1,0 +1,144 @@
+.container { padding: 1.5rem 0; }
+
+.explainer {
+  background: var(--color-amber-bg);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.explainerTitle {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-amber-text);
+  margin-bottom: 8px;
+}
+
+.explainerText {
+  font-size: 13px;
+  color: var(--color-amber-text);
+  opacity: 0.85;
+  line-height: 1.7;
+}
+
+.questions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 1.5rem;
+}
+
+.questionCard {
+  background: var(--color-surface);
+  border: 0.5px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 1rem 1.25rem;
+}
+
+.questionTop {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  margin-bottom: 8px;
+}
+
+.questionMark {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--color-amber-text);
+  flex-shrink: 0;
+  line-height: 1.4;
+}
+
+.questionText {
+  font-size: 14px;
+  color: var(--color-text);
+  line-height: 1.5;
+  flex: 1;
+}
+
+.questionMeta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.categoryBadge {
+  font-size: 11px;
+  padding: 3px 9px;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+.priority {
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.impact {
+  display: flex;
+  gap: 6px;
+  background: var(--color-surface-2);
+  border-radius: var(--radius-sm);
+  padding: 7px 10px;
+}
+
+.impactLabel {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--color-text-3);
+  white-space: nowrap;
+}
+
+.impactText {
+  font-size: 12px;
+  color: var(--color-text-2);
+  line-height: 1.5;
+}
+
+.footer {
+  background: var(--color-surface-2);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem 1.5rem;
+}
+
+.footerTitle {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-text);
+  margin-bottom: 10px;
+}
+
+.footerList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  counter-reset: steps;
+}
+
+.footerList li {
+  font-size: 13px;
+  color: var(--color-text-2);
+  line-height: 1.5;
+  display: flex;
+  gap: 10px;
+  counter-increment: steps;
+}
+
+.footerList li::before {
+  content: counter(steps);
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--color-text-3);
+  min-width: 18px;
+  height: 18px;
+  border: 0.5px solid var(--color-border-strong);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
